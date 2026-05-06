@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Clones PAW — Solusi AI Automation untuk UKM Indonesia. Audit alur kerja, otomatisasi proses bisnis, dan tingkatkan efisiensi operasional Anda.">
+  <meta name="theme-color" content="#09090b">
+  <title>Clones PAW | AI Automation Impact for Indonesian SMEs</title>
+
+  <!-- Primary Font: Urbanist -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Secondary Font: Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Icons (inline SVG + feather fallback) -->
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a href="#main-content" class="skip-link">Lewati ke konten</a>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="/" class="logo" aria-label="Clones PAW — Beranda">
+        <span class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+            <path d="M8 22V10l8 4-2 3.5L8 22z" fill="#fff"/>
+            <path d="M24 10v12l-8-4 2-3.5L24 10z" fill="rgba(255,255,255,0.7)"/>
+            <defs>
+              <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32">
+                <stop stop-color="#ea2b16"/>
+                <stop offset="1" stop-color="#ff3b26"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo-text">Clones<span class="logo-accent">PAW</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li><a href="#layanan" class="nav-link">Layanan</a></li>
+          <li><a href="#proses" class="nav-link">Proses</a></li>
+          <li><a href="#tentang" class="nav-link">Tentang</a></li>
+          <li><a href="#kontak" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Pilih bahasa">
+          <button class="lang-option active" aria-pressed="true" data-lang="id">🇮🇩 ID</button>
+          <button class="lang-option" aria-pressed="false" data-lang="en">🇺🇸 EN</button>
+        </div>
+
+        <a href="#cta" class="tf-btn tf-btn--sm">Mulai Sekarang</a>
+      </div>
+
+      <!-- Mobile menu toggle -->
+      <button class="menu-toggle" aria-label="Buka menu" aria-expanded="false" id="menuToggle">
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile nav -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#layanan" class="mobile-nav-link">Layanan</a></li>
+        <li><a href="#proses" class="mobile-nav-link">Proses</a></li>
+        <li><a href="#tentang" class="mobile-nav-link">Tentang</a></li>
+        <li><a href="#kontak" class="mobile-nav-link">Kontak</a></li>
+        <li><a href="#cta" class="tf-btn tf-btn--full">Mulai Sekarang</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="section-hero" id="hero">
+      <!-- Red glow corners -->
+      <div class="hero-glow hero-glow--tr" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--bl" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <span class="hero-badge">🚀 AI untuk Bisnis Indonesia</span>
+        <h1 class="hero-title">
+          <span class="hero-title-line">Transformasi Bisnis</span>
+          <span class="hero-title-line hero-title-line--accent">dengan Otomatisasi AI</span>
+        </h1>
+        <p class="hero-subtitle">
+          Clones PAW membantu UKM Indonesia mengaudit, mengotomatisasi, dan mengoptimalkan
+          alur kerja bisnis Anda dengan kekuatan AI. Tingkatkan efisiensi hingga <strong>300%</strong>.
+        </p>
+        <div class="hero-cta-group">
+          <a href="#cta" class="tf-btn tf-btn--primary">
+            Pesan Audit AI Gratis
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#proses" class="tf-btn tf-btn--outline">
+            Lihat Cara Kerja
+          </a>
+        </div>
+
+        <!-- Stats -->
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-value">200+</span>
+            <span class="hero-stat-label">UKM Terlayani</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">300%</span>
+            <span class="hero-stat-label">Peningkatan Efisiensi</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-value">24/7</span>
+            <span class="hero-stat-label">Otomatisasi AI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero image / illustration -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-card hero-card--1">
+          <div class="hero-card-icon">⚡</div>
+          <div class="hero-card-label">AI Automation</div>
+        </div>
+        <div class="hero-card hero-card--2">
+          <div class="hero-card-icon">📊</div>
+          <div class="hero-card-label">Analytics</div>
+        </div>
+        <div class="hero-card hero-card--3">
+          <div class="hero-card-icon">🤖</div>
+          <div class="hero-card-label">Smart Workflow</div>
+        </div>
+        <div class="hero-circle" aria-hidden="true"></div>
+      </div>
+
+      <!-- Scroll More -->
+      <a href="#layanan" class="scroll-more" aria-label="Scroll ke bawah">
+        <span class="scroll-more-text">Jelajahi Lebih</span>
+        <svg class="scroll-more-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- Layanan Section -->
+    <section class="section section-light" id="layanan">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Layanan</span>
+          <h2 class="section-title">Solusi AI untuk <span class="text-accent">Bisnis Anda</span></h2>
+          <p class="section-desc">
+            Kami menyediakan rangkaian lengkap solusi otomatisasi AI yang dirancang
+            khusus untuk kebutuhan UKM di Indonesia.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-animate>
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="rgba(253,58,37,0.1)"/>
+                <path d="M10 22V12l6 3-1.5 2.5L10 22z" fill="#fd3a25"/>
+                <path d="M22 12v10l-6-3 1.5-2.5L22 12z" fill="#ea2b16"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Audit Alur Kerja AI</h3>
+            <p class="service-card-desc">
+              Kami menganalisis proses bisnis Anda untuk mengidentifikasi peluang
+              otomatisasi yang dapat menghemat waktu dan biaya operasional.
+            </p>
+            <a href="#cta" class="service-card-link">Pelajari lebih →</a>
+          </article>
+
+          <article class="service-card" data-animate>
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="rgba(253,58,37,0.1)"/>
+                <path d="M16 8v3M16 21v3M8 16h3M21 16h3M12.5 12.5l2 2M17.5 17.5l2 2M19.5 12.5l-2 2M14.5 17.5l-2 2" stroke="#fd3a25" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">Otomatisasi Proses</h3>
+            <p class="service-card-desc">
+              Implementasi otomatisasi end-to-end untuk proses repetitif —
+              dari entri data hingga manajemen inventaris dan layanan pelanggan.
+            </p>
+            <a href="#cta" class="service-card-link">Pelajari lebih →</a>
+          </article>
+
+          <article class="service-card" data-animate>
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="rgba(253,58,37,0.1)"/>
+                <path d="M10 20l4-4 3 3 5-6" stroke="#fd3a25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22 14v4h-4" stroke="#fd3a25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">AI Analytics Dashboard</h3>
+            <p class="service-card-desc">
+              Pantau performa bisnis Anda secara real-time dengan dashboard
+              analitik AI yang memberikan insight actionable untuk pertumbuhan.
+            </p>
+            <a href="#cta" class="service-card-link">Pelajari lebih →</a>
+          </article>
+
+          <article class="service-card" data-animate>
+            <div class="service-card-icon">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="rgba(253,58,37,0.1)"/>
+                <path d="M15 26c5.523 0 10-4.477 10-10S20.523 6 15 6 5 10.477 5 16c0 1.767.46 3.428 1.264 4.876L5 26l5.124-1.264C11.572 25.54 13.233 26 15 26z" stroke="#fd3a25" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="service-card-title">AI Chatbot Bisnis</h3>
+            <p class="service-card-desc">
+              Chatbot cerdas 24/7 untuk layanan pelanggan, penjualan, dan
+              dukungan internal yang terintegrasi dengan sistem Anda.
+            </p>
+            <a href="#cta" class="service-card-link">Pelajari lebih →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proses Section -->
+    <section class="section section-dark" id="proses">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag section-tag--dark">Proses</span>
+          <h2 class="section-title section-title--light">
+            Bagaimana Kami <span class="text-accent">Bekerja</span>
+          </h2>
+          <p class="section-desc section-desc--light">
+            Empat langkah sederhana untuk mentransformasi bisnis Anda dengan AI.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card" data-animate>
+            <span class="process-step">01</span>
+            <h3 class="process-card-title">Audit &amp; Analisis</h3>
+            <p class="process-card-desc">
+              Tim ahli kami menganalisis alur kerja bisnis Anda untuk menemukan
+              bottleneck dan peluang otomatisasi yang paling impactful.
+            </p>
+          </div>
+
+          <div class="process-card" data-animate>
+            <span class="process-step">02</span>
+            <h3 class="process-card-title">Desain Solusi</h3>
+            <p class="process-card-desc">
+              Kami merancang solusi AI yang disesuaikan dengan kebutuhan
+              spesifik dan anggaran bisnis Anda.
+            </p>
+          </div>
+
+          <div class="process-card" data-animate>
+            <span class="process-step">03</span>
+            <h3 class="process-card-title">Implementasi</h3>
+            <p class="process-card-desc">
+              Deployment dan integrasi solusi AI ke dalam infrastruktur bisnis
+              Anda dengan minimal downtime.
+            </p>
+          </div>
+
+          <div class="process-card" data-animate>
+            <span class="process-step">04</span>
+            <h3 class="process-card-title">Optimasi &amp; Dukungan</h3>
+            <p class="process-card-desc">
+              Monitoring berkelanjutan, optimasi performa, dan dukungan teknis
+              24/7 untuk memastikan ROI maksimal.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Section -->
+    <section class="section section-light" id="tentang">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <span class="section-tag">Tentang Kami</span>
+            <h2 class="section-title">
+              Misi Kami: <span class="text-accent">Demokratisasi AI</span> untuk UKM Indonesia
+            </h2>
+            <p class="about-text">
+              Clones PAW lahir dari keyakinan bahwa teknologi AI bukan hanya untuk
+              perusahaan besar. Kami berkomitmen untuk membuat otomatisasi AI
+              terjangkau dan mudah diakses oleh usaha kecil dan menengah di Indonesia.
+            </p>
+            <p class="about-text">
+              Dengan pengalaman lebih dari 5 tahun di industri AI dan otomatisasi,
+              tim kami telah membantu lebih dari 200 UKM di seluruh Indonesia untuk
+              meningkatkan efisiensi operasional dan mempercepat pertumbuhan bisnis.
+            </p>
+            <div class="about-features">
+              <div class="about-feature">
+                <span class="about-feature-icon">✓</span>
+                <span>Tim ahli AI &amp; otomatisasi bersertifikasi</span>
+              </div>
+              <div class="about-feature">
+                <span class="about-feature-icon">✓</span>
+                <span>Solusi 100% disesuaikan dengan bisnis Anda</span>
+              </div>
+              <div class="about-feature">
+                <span class="about-feature-icon">✓</span>
+                <span>Dukungan teknis 24/7 dalam Bahasa Indonesia</span>
+              </div>
+              <div class="about-feature">
+                <span class="about-feature-icon">✓</span>
+                <span>Garansi hasil — ROI terukur dalam 90 hari</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="about-card">
+              <span class="about-stat-value">200+</span>
+              <span class="about-stat-label">UKM Terlayani</span>
+            </div>
+            <div class="about-card">
+              <span class="about-stat-value">95%</span>
+              <span class="about-stat-label">Klien Puas</span>
+            </div>
+            <div class="about-card">
+              <span class="about-stat-value">5+</span>
+              <span class="about-stat-label">Tahun Pengalaman</span>
+            </div>
+            <div class="about-card">
+              <span class="about-stat-value">34</span>
+              <span class="about-stat-label">Provinsi Terjangkau</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section section-cta" id="cta">
+      <!-- Red glow corners -->
+      <div class="hero-glow hero-glow--tr" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--bl" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="cta-content">
+          <h2 class="cta-title">
+            Siap Transformasi Bisnis Anda dengan <span class="text-accent">AI</span>?
+          </h2>
+          <p class="cta-desc">
+            Dapatkan audit AI gratis senilai <strong>Rp 5.000.000</strong> dan
+            temukan potensi penghematan hingga 70% biaya operasional bisnis Anda.
+          </p>
+          <form class="cta-form" id="ctaForm">
+            <div class="cta-form-group">
+              <input
+                type="text"
+                name="name"
+                class="cta-input"
+                placeholder="Nama lengkap"
+                required
+                aria-label="Nama lengkap"
+              >
+            </div>
+            <div class="cta-form-group">
+              <input
+                type="email"
+                name="email"
+                class="cta-input"
+                placeholder="Alamat email"
+                required
+                aria-label="Alamat email"
+              >
+            </div>
+            <div class="cta-form-group">
+              <input
+                type="tel"
+                name="phone"
+                class="cta-input"
+                placeholder="Nomor WhatsApp"
+                aria-label="Nomor WhatsApp"
+              >
+            </div>
+            <button type="submit" class="tf-btn tf-btn--primary tf-btn--full">
+              Jadwalkan Audit AI Gratis
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </form>
+          <p class="cta-note">Tidak ada biaya tersembunyi. Konsultasi awal 100% gratis.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak / Footer -->
+    <footer class="footer" id="kontak">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="/" class="logo">
+              <span class="logo-icon">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="32" height="32" rx="8" fill="url(#logo-grad-footer)"/>
+                  <path d="M8 22V10l8 4-2 3.5L8 22z" fill="#fff"/>
+                  <path d="M24 10v12l-8-4 2-3.5L24 10z" fill="rgba(255,255,255,0.7)"/>
+                  <defs>
+                    <linearGradient id="logo-grad-footer" x1="0" y1="0" x2="32" y2="32">
+                      <stop stop-color="#ea2b16"/>
+                      <stop offset="1" stop-color="#ff3b26"/>
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </span>
+              <span class="logo-text">Clones<span class="logo-accent">PAW</span></span>
+            </a>
+            <p class="footer-desc">
+              Solusi AI Automation terdepan untuk UKM Indonesia. Kami membantu bisnis
+              Anda tumbuh lebih cepat dengan otomatisasi cerdas.
+            </p>
+            <div class="footer-social">
+              <a href="#" class="social-link" aria-label="Twitter">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M11.5 8.8L18 1h-1.6l-5.7 6.8L6.2 1H1l6.8 10.2L1 19h1.6l5.9-7.2L13.3 19H18.5L11.5 8.8zM3.6 2.2h2.5L15.4 17.8h-2.5L3.6 2.2z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M5 3.5A1.5 1.5 0 013.5 5v10A1.5 1.5 0 015 16.5h10a1.5 1.5 0 001.5-1.5V5A1.5 1.5 0 0015 3.5H5zm1.5 3h1.8v6H6.5v-6zm.9-1.5a1 1 0 110-2 1 1 0 010 2zm3.6 1.5h1.7v.8h.02c.24-.45.83-.9 1.7-.9 1.8 0 2.1 1.2 2.1 2.7v3.4h-1.8v-3c0-.7 0-1.6-1-1.6s-1.1.8-1.1 1.6v3h-1.8v-6z"/>
+                </svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M10 5a5 5 0 100 10 5 5 0 000-10zm0 8.3a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-8.6a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0zM6 1.8A4.2 4.2 0 001.8 6v8A4.2 4.2 0 006 18.2h8a4.2 4.2 0 004.2-4.2V6A4.2 4.2 0 0014 1.8H6zM14 0a6 6 0 016 6v8a6 6 0 01-6 6H6a6 6 0 01-6-6V6a6 6 0 016-6h8z"/>
+                </svg>
+              </a>
+              <a href="https://github.com/kaine-na/testcloneweb-scpdesign" class="social-link github-link" aria-label="GitHub Repository" target="_blank" rel="noopener noreferrer">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path d="M10 0C4.477 0 0 4.484 0 10.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0110 4.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0020 10.017C20 4.484 15.522 0 10 0z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Layanan</h4>
+            <ul class="footer-nav">
+              <li><a href="#layanan">Audit Alur Kerja AI</a></li>
+              <li><a href="#layanan">Otomatisasi Proses</a></li>
+              <li><a href="#layanan">AI Analytics Dashboard</a></li>
+              <li><a href="#layanan">AI Chatbot Bisnis</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Perusahaan</h4>
+            <ul class="footer-nav">
+              <li><a href="#tentang">Tentang Kami</a></li>
+              <li><a href="#proses">Proses Kerja</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Karir</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-nav-col">
+            <h4 class="footer-heading">Kontak</h4>
+            <ul class="footer-nav">
+              <li><a href="mailto:halo@clonespaw.id">halo@clonespaw.id</a></li>
+              <li><a href="tel:+6281234567890">+62 812 3456 7890</a></li>
+              <li><a href="#">Jakarta, Indonesia</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2026 Clones PAW. All rights reserved.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Kebijakan Privasi</a>
+            <a href="#">Syarat &amp; Ketentuan</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Go Top Button -->
+  <button class="go-top" id="goTop" aria-label="Kembali ke atas">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M4 10l4-4 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" aria-live="polite" hidden>
+    <span class="toast-message"></span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
